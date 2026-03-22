@@ -1,1 +1,3 @@
-# water_contamination_check
+Run the Dashboard:
+
+   streamlit run main.py
